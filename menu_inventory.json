@@ -1,0 +1,51 @@
+[
+    {
+        "item_id": "M101",
+        "name": "Espresso",
+        "category": "Coffee",
+        "price": 3,
+        "stock": 25
+    },
+    {
+        "item_id": "M102",
+        "name": "Cappuccino",
+        "category": "Coffee",
+        "price": 4.5,
+        "stock": 15
+    },
+    {
+        "item_id": "M103",
+        "name": "Iced Latte",
+        "category": "Coffee",
+        "price": 4.75,
+        "stock": 18
+    },
+    {
+        "item_id": "M104",
+        "name": "Masala Chai",
+        "category": "Tea",
+        "price": 2.5,
+        "stock": 30
+    },
+    {
+        "item_id": "M105",
+        "name": "Butter Croissant",
+        "category": "Bakery",
+        "price": 3.25,
+        "stock": 12
+    },
+    {
+        "item_id": "M106",
+        "name": "Club Sandwich",
+        "category": "Snacks",
+        "price": 6.5,
+        "stock": 10
+    },
+    {
+        "item_id": "M107",
+        "name": "Chocolate Brownie",
+        "category": "Dessert",
+        "price": 3.75,
+        "stock": 4
+    }
+]

@@ -1,0 +1,47 @@
+[
+    {
+        "order_id": "ORD-0001",
+        "customer_id": "C102",
+        "customer_name": "ali",
+        "customer_phone": "M102",
+        "timestamp": "2026-12-26T17:20:40",
+        "items": [
+            {
+                "item_id": "M102",
+                "name": "Cappuccino",
+                "unit_price": 4.5,
+                "quantity": 2,
+                "line_total": 9
+            }
+        ],
+        "subtotal": 9,
+        "discount_percent": 0,
+        "discount_amount": 0,
+        "tax_amount": 0.45,
+        "grand_total": 9.45,
+        "loyalty_points_earned": 0
+    },
+    {
+        "order_id": "ORD-0002",
+        "customer_id": "C103",
+        "customer_name": "Muhammad ali huzaifa",
+        "customer_phone": "03429171685",
+        "timestamp": "2026-12-27 01:28:11",
+        "items": [
+            {
+                "item_id": "M102",
+                "name": "Cappuccino",
+                "unit_price": 4.5,
+                "quantity": 3,
+                "line_total": 13.5
+            }
+        ],
+        "subtotal": 13.5,
+        "discount_percent": 0,
+        "discount_amount": 0,
+        "tax_amount": 0.68,
+        "grand_total": 14.18,
+        "loyalty_points": 14,
+        "loyalty_points_earned": 14
+    }
+]

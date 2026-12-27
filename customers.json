@@ -1,0 +1,32 @@
+[
+    {
+        "customer_id": "C101",
+        "name": "ali",
+        "phone": "1",
+        "email": "",
+        "total_orders": 0,
+        "total_spent": 0,
+        "loyalty_points": 0,
+        "joined_on": "2026-12-26"
+    },
+    {
+        "customer_id": "C102",
+        "name": "ali",
+        "phone": "M102",
+        "email": "ali@gmail.com",
+        "total_orders": 1,
+        "total_spent": 9.45,
+        "loyalty_points": 9,
+        "joined_on": "2026-12-26"
+    },
+    {
+        "customer_id": "C103",
+        "name": "Muhammad ali huzaifa",
+        "phone": "03429171685",
+        "email": "helllbrrothers15505@gmail.com",
+        "total_orders": 1,
+        "total_spent": 14.18,
+        "loyalty_points": 14,
+        "joined_on": "2026-12-27 01:28:11"
+    }
+]
